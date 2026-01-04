@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>باربری آسماری اصفهان | خدمات اسباب کشی و حمل اثاثیه</title>
+    <meta name="description" content="گروه باربری آسماری اصفهان، متخصص در اسباب کشی منزل، بسته بندی اثاثیه و حمل بار با کادر مجرب و ضمانت سلامت کالا. ارائه دهنده کامیون مسقف و نیسان بار.">
+    <meta name="keywords" content="باربری اصفهان, اسباب کشی اصفهان, حمل اثاثیه منزل اصفهان, اتوبار اصفهان, کارگر اسباب کشی, بسته بندی اثاثیه, وانت بار اصفهان, آسماری">
+    <meta name="author" content="گروه آسماری">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://asemari.com/">
+    <meta property="og:title" content="باربری آسماری اصفهان | خدمات حرفه‌ای اسباب کشی">
+    <meta property="og:description" content="جابه‌جایی بدون استرس با گروه تخصصی آسماری. بسته بندی حرفه‌ای، کامیون‌های VIP و کارگران مجرب در اصفهان.">
+    <meta property="og:image" content="https://asemari.com/pics/cover.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="1200">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="باربری آسماری اصفهان | خدمات حرفه‌ای اسباب کشی">
+    <meta name="twitter:description" content="جابه‌جایی بدون استرس با گروه تخصصی آسماری در اصفهان.">
+    <meta name="twitter:image" content="https://asemari.com/pics/cover.jpg">
+    
+    <!-- فونت وزیرمتن -->
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- آیکون‌ها -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'asemari-orange': '#FF6600', // رنگ نارنجی برند
+                        'asemari-blue': '#0F172A',   // آبی کاربنی تیره (Slate 900)
+                        'asemari-light-blue': '#1E293B', // آبی کاربنی روشن‌تر برای هاور
+                    },
+                    fontFamily: {
+                        sans: ['Vazirmatn', 'sans-serif'],
+                    },
+                    animation: {
+                        'bounce-slow': 'bounce 2s infinite',
+                        'pulse-slow': 'pulse 3s infinite',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            overflow-x: hidden;
+        }
+        .hero-overlay {
+            background: linear-gradient(to left, rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.7));
+        }
+        .text-shadow {
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        .smooth-scroll {
+            scroll-behavior: smooth;
+        }
+        /* Sticky Button Animation */
+        .sticky-btn {
+            box-shadow: 0 0 0 0 rgba(255, 102, 0, 0.7);
+            animation: pulse-orange 2s infinite;
+        }
+        @keyframes pulse-orange {
+            0% {
+                transform: scale(0.95);
+                box-shadow: 0 0 0 0 rgba(255, 102, 0, 0.7);
+            }
+            70% {
+                transform: scale(1);
+                box-shadow: 0 0 0 10px rgba(255, 102, 0, 0);
+            }
+            100% {
+                transform: scale(0.95);
+                box-shadow: 0 0 0 0 rgba(255, 102, 0, 0);
+            }
+        }
+        /* کلاس برای نمایش صحیح اعداد فارسی در حالت تلفن */
+        .phone-num {
+            direction: ltr;
+            display: inline-block;
+            unicode-bidi: embed;
+        }
+        /* Gradient Overlay for Fleet Images */
+        .fleet-gradient {
+            background: linear-gradient(to top, rgba(15, 23, 42, 0.9) 0%, rgba(15, 23, 42, 0.4) 50%, rgba(255, 255, 255, 0) 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 smooth-scroll">
+
+    <!-- Sticky Call Button -->
+    <a href="tel:09137360687" class="fixed bottom-6 left-6 z-50 bg-asemari-orange text-white w-16 h-16 rounded-full flex items-center justify-center sticky-btn md:hidden" aria-label="تماس با باربری">
+        <i class="fas fa-phone-alt text-2xl"></i>
+    </a>
+
+    <!-- Navbar -->
+    <nav class="bg-asemari-blue text-white fixed w-full z-50 shadow-lg transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <img class="h-12 w-auto" src="https://asemari.com/pics/logo/logo_white_and_orange.png" alt="لوگو باربری آسماری">
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 space-x-reverse items-center">
+                    <a href="#home" class="hover:text-asemari-orange transition duration-300 font-medium">خانه</a>
+                    <a href="#services" class="hover:text-asemari-orange transition duration-300 font-medium">خدمات</a>
+                    <a href="#about" class="hover:text-asemari-orange transition duration-300 font-medium">درباره ما</a>
+                    <a href="#gallery" class="hover:text-asemari-orange transition duration-300 font-medium">نمونه کارها</a>
+                    <a href="#fleet" class="hover:text-asemari-orange transition duration-300 font-medium">ناوگان ما</a>
+                </div>
+
+                <!-- CTA Button -->
+                <div class="hidden md:block">
+                    <a href="tel:09137360687" class="bg-asemari-orange hover:bg-orange-600 text-white px-6 py-2 rounded-full font-bold transition duration-300 flex items-center shadow-lg transform hover:scale-105">
+                        <i class="fas fa-phone-alt ml-2"></i> <span class="phone-num mr-2">۰۹۱۳۷۳۶۰۶۸۷</span>
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-white focus:outline-none" aria-label="منوی موبایل">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="hidden md:hidden bg-asemari-blue border-t border-gray-700">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 text-center">
+                <a href="#home" class="block px-3 py-2 rounded-md text-base font-medium hover:text-asemari-orange">خانه</a>
+                <a href="#services" class="block px-3 py-2 rounded-md text-base font-medium hover:text-asemari-orange">خدمات</a>
+                <a href="#about" class="block px-3 py-2 rounded-md text-base font-medium hover:text-asemari-orange">درباره ما</a>
+                <a href="#gallery" class="block px-3 py-2 rounded-md text-base font-medium hover:text-asemari-orange">نمونه کارها</a>
+                <a href="#fleet" class="block px-3 py-2 rounded-md text-base font-medium hover:text-asemari-orange">ناوگان ما</a>
+                <a href="tel:09137360687" class="block mt-4 bg-asemari-orange text-white px-5 py-3 rounded-lg font-bold mx-4">
+                    تماس: <span class="phone-num">۰۹۱۳۷۳۶۰۶۸۷</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen flex items-center justify-center pt-20">
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://asemari.com/pics/1.jpg" alt="کارگر اسباب کشی در حال حمل مبل در اصفهان" class="w-full h-full object-cover object-center">
+            <div class="absolute inset-0 hero-overlay"></div>
+        </div>
+
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto">
+            <h1 class="hidden">باربری آسماری اصفهان</h1>
+            <h2 class="text-asemari-orange font-bold text-lg md:text-xl mb-2 tracking-wide uppercase animate-pulse">
+                گروه تخصصی جابه‌جایی آسماری
+            </h2>
+            <div class="text-4xl md:text-6xl font-extrabold text-white mb-6 leading-tight text-shadow">
+                جابه‌جایی خانه شما در <span class="text-asemari-orange">اصفهان</span><br>
+                بدون استرس، بدون خط‌ و خش
+            </div>
+            <p class="text-gray-200 text-lg md:text-xl mb-10 max-w-2xl mx-auto">
+                تیم حرفه‌ای آسماری با تجهیزات بسته‌بندی مدرن و ضمانت کتبی، آرامش را به اسباب‌کشی شما باز می‌گرداند.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#contact" class="bg-asemari-orange hover:bg-orange-600 text-white text-lg font-bold py-4 px-8 rounded-lg shadow-xl transition transform hover:-translate-y-1">
+                    استعلام قیمت رایگان
+                </a>
+                <a href="#gallery" class="bg-transparent border-2 border-white text-white hover:bg-white hover:text-asemari-blue text-lg font-bold py-4 px-8 rounded-lg transition transform hover:-translate-y-1">
+                    مشاهده نمونه کارها
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section (Why Us) -->
+    <section class="py-20 bg-white" id="about">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-asemari-blue mb-4">چرا همشهریان اصفهانی «آسماری» را انتخاب می‌کنند؟</h2>
+                <div class="w-24 h-1 bg-asemari-orange mx-auto rounded"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-gray-50 p-8 rounded-2xl border-b-4 border-asemari-orange hover:shadow-2xl transition duration-300 group text-center">
+                    <div class="w-20 h-20 bg-orange-100 text-asemari-orange rounded-full flex items-center justify-center mx-auto mb-6 text-3xl group-hover:bg-asemari-orange group-hover:text-white transition">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-asemari-blue mb-3">تضمین سلامت بار</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        ما با استفاده از پتوهای مخصوص و بسته‌بندی چندلایه، سلامت وسایل شما (یخچال ساید، پیانو و...) را تضمین می‌کنیم.
+                    </p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="bg-gray-50 p-8 rounded-2xl border-b-4 border-asemari-blue hover:shadow-2xl transition duration-300 group text-center">
+                    <div class="w-20 h-20 bg-blue-100 text-asemari-blue rounded-full flex items-center justify-center mx-auto mb-6 text-3xl group-hover:bg-asemari-blue group-hover:text-white transition">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-asemari-blue mb-3">تیم حرفه‌ای و با اخلاق</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        نیروهای ما کارگر ساده نیستند؛ متخصصانی آموزش‌دیده هستند که به حریم خصوصی شما احترام می‌گذارند.
+                    </p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="bg-gray-50 p-8 rounded-2xl border-b-4 border-asemari-orange hover:shadow-2xl transition duration-300 group text-center">
+                    <div class="w-20 h-20 bg-orange-100 text-asemari-orange rounded-full flex items-center justify-center mx-auto mb-6 text-3xl group-hover:bg-asemari-orange group-hover:text-white transition">
+                        <i class="fas fa-wallet"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-asemari-blue mb-3">قیمت شفاف و منصفانه</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        قیمت نهایی قبل از شروع کار مشخص می‌شود. در آسماری خبری از تغییر قیمت پای کار یا انعام اجباری نیست.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section with Image -->
+    <section id="services" class="py-20 bg-asemari-blue text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-64 h-64 bg-asemari-orange opacity-10 rounded-full -mr-32 -mt-32"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2">
+                    <h2 class="text-orange-500 font-bold tracking-wide uppercase mb-2">خدمات ما</h2>
+                    <h3 class="text-3xl md:text-4xl font-bold mb-6">صفر تا صد جابه‌جایی با استانداردهای مدرن</h3>
+                    <p class="text-gray-300 mb-8 leading-loose text-lg">
+                        ما در آسماری فقط بار جابه‌جا نمی‌کنیم، ما مسئولیت انتقال زندگی شما به خانه جدید را بر عهده می‌گیریم. از بسته‌بندی کوچکترین ظروف تا حمل سنگین‌ترین گاوصندوق‌ها.
+                    </p>
+                    
+                    <ul class="space-y-4">
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-asemari-orange ml-3 text-xl"></i>
+                            <span>بسته‌بندی حرفه‌ای (استرچ رپ، بابل رپ، کارتن‌های ۵ لایه)</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-asemari-orange ml-3 text-xl"></i>
+                            <span>حمل تخصصی یخچال ساید، گاوصندوق و پیانو</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-asemari-orange ml-3 text-xl"></i>
+                            <span>چیدمان و باز کردن وسایل در مقصد</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-asemari-orange ml-3 text-xl"></i>
+                            <span>سرویس‌دهی در تمام مناطق اصفهان و حومه</span>
+                        </li>
+                    </ul>
+
+                    <div class="mt-10">
+                        <a href="tel:09137360687" class="inline-block bg-white text-asemari-blue font-bold py-3 px-8 rounded-lg hover:bg-gray-100 transition">
+                            <i class="fas fa-phone ml-2"></i> مشاوره رایگان تلفنی
+                        </a>
+                    </div>
+                </div>
+                <div class="lg:w-1/2 relative">
+                    <div class="absolute inset-0 bg-asemari-orange transform rotate-3 rounded-2xl opacity-20"></div>
+                    <img src="https://asemari.com/pics/2.jpg" alt="خدمات بسته‌بندی اثاثیه منزل آسماری" class="relative rounded-2xl shadow-2xl border-4 border-gray-700 w-full object-cover h-[400px]">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-asemari-blue mb-4">گالری تصاویر و نمونه کارها</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">تصاویر واقعی از تیم آسماری در حین انجام وظیفه، با تجهیزات کامل.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Gallery Item 1 -->
+                <div class="group relative overflow-hidden rounded-xl shadow-lg h-64 cursor-pointer">
+                    <img src="https://asemari.com/pics/3.jpg" alt="حمل یخچال ساید در راه پله" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black via-black/70 to-transparent p-4 flex items-end justify-between">
+                        <span class="text-white font-bold flex items-center">
+                            <i class="fas fa-dolly text-asemari-orange ml-2"></i> حمل تخصصی یخچال
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 2 -->
+                <div class="group relative overflow-hidden rounded-xl shadow-lg h-64 cursor-pointer">
+                    <img src="https://asemari.com/pics/2.jpg" alt="بسته بندی اثاثیه منزل" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black via-black/70 to-transparent p-4 flex items-end justify-between">
+                        <span class="text-white font-bold flex items-center">
+                            <i class="fas fa-box-open text-asemari-orange ml-2"></i> بسته‌بندی اصولی
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 3 -->
+                <div class="group relative overflow-hidden rounded-xl shadow-lg h-64 cursor-pointer">
+                    <img src="https://asemari.com/pics/4.jpg" alt="چیدمان بار در کامیون مسقف" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black via-black/70 to-transparent p-4 flex items-end justify-between">
+                        <span class="text-white font-bold flex items-center">
+                            <i class="fas fa-truck-loading text-asemari-orange ml-2"></i> چیدمان منظم بار
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 4 -->
+                <div class="group relative overflow-hidden rounded-xl shadow-lg h-64 cursor-pointer">
+                    <img src="https://asemari.com/pics/1.jpg" alt="کارگر حمل مبلمان" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black via-black/70 to-transparent p-4 flex items-end justify-between">
+                        <span class="text-white font-bold flex items-center">
+                            <i class="fas fa-couch text-asemari-orange ml-2"></i> حمل ایمن مبلمان
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 5 -->
+                <div class="group relative overflow-hidden rounded-xl shadow-lg h-64 cursor-pointer">
+                    <img src="https://asemari.com/pics/5.jpg" alt="تیم کارگری حرفه ای" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black via-black/70 to-transparent p-4 flex items-end justify-between">
+                        <span class="text-white font-bold flex items-center">
+                            <i class="fas fa-user-shield text-asemari-orange ml-2"></i> تیم حرفه‌ای و قوی
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 6 -->
+                <div class="group relative overflow-hidden rounded-xl shadow-lg h-64 cursor-pointer">
+                    <img src="https://asemari.com/pics/6.jpg" alt="بارگیری کامیون اسباب کشی" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black via-black/70 to-transparent p-4 flex items-end justify-between">
+                        <span class="text-white font-bold flex items-center">
+                            <i class="fas fa-people-carry text-asemari-orange ml-2"></i> بارگیری دقیق
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW SECTION: Fleet / Transport Vehicles -->
+    <!-- جداکننده بصری با border-t و رنگ زمینه سفید -->
+    <section id="fleet" class="py-24 bg-white border-t-8 border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- بخش متن و توضیحات در بالا -->
+            <div class="text-center max-w-4xl mx-auto mb-16">
+                <div class="flex items-center justify-center mb-4">
+                    <span class="h-1 w-12 bg-asemari-orange rounded-full inline-block"></span>
+                    <h2 class="text-orange-600 font-bold tracking-wide uppercase px-3">ناوگان مجهز آسماری</h2>
+                    <span class="h-1 w-12 bg-asemari-orange rounded-full inline-block"></span>
+                </div>
+                <h3 class="text-3xl md:text-4xl font-bold text-asemari-blue mb-6">آرامش خیال با ماشین‌های تمیز و مجهز</h3>
+                <p class="text-gray-600 text-lg leading-relaxed">
+                    در گروه آسماری، ما صفر تا صد اسباب‌کشی را مدیریت می‌کنیم. هماهنگی خودروی مناسب با حجم بار شما بر عهده ماست تا دیگر نگران کثیف بودن کانتینر یا پیدا کردن ماشین مطمئن نباشید.
+                    <br><strong>تمامی ماشین‌های ما مخصوص حمل اثاثیه منزل بوده و کاملاً تمیز و موکت‌کاری شده هستند.</strong>
+                </p>
+                
+                <div class="mt-8 flex flex-col md:flex-row justify-center gap-6 text-right md:text-center">
+                    <div class="flex items-center justify-center bg-gray-50 px-6 py-4 rounded-lg border border-gray-200">
+                        <i class="fas fa-truck-moving text-2xl text-asemari-blue ml-3"></i>
+                        <div>
+                            <div class="font-bold text-gray-800">کامیون‌های مسقف VIP</div>
+                            <div class="text-sm text-gray-500">دیواره‌های تمام موکت + ۱۰۰ پتو</div>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-center bg-gray-50 px-6 py-4 rounded-lg border border-gray-200">
+                        <i class="fas fa-truck-pickup text-2xl text-asemari-orange ml-3"></i>
+                        <div>
+                            <div class="font-bold text-gray-800">نیسان و وانت مجهز</div>
+                            <div class="text-sm text-gray-500">مخصوص بارهای سبک و حساس</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-8">
+                    <a href="tel:09137360687" class="inline-flex items-center font-bold text-asemari-orange hover:text-orange-700 transition border-b-2 border-asemari-orange pb-1">
+                        <span>هماهنگی خودرو و کارگر</span>
+                        <i class="fas fa-arrow-left mr-2"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- بخش تصاویر ناوگان در پایین -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Large Image (Truck) -->
+                <div class="md:col-span-2 relative h-72 rounded-2xl overflow-hidden shadow-xl group border border-gray-200">
+                    <img src="https://asemari.com/pics/navgan/1.jpg" alt="کامیون مسقف آسماری" class="w-full h-full object-cover transition duration-700 group-hover:scale-105">
+                    <!-- Gradient Overlay -->
+                    <div class="absolute inset-0 fleet-gradient"></div>
+                    <div class="absolute bottom-5 right-5 text-white">
+                        <h4 class="text-xl font-bold mb-1">کامیون‌های مسقف ۶ متری</h4>
+                        <p class="text-gray-300 text-sm">مخصوص اثاث‌کشی با ظرفیت بالا</p>
+                    </div>
+                </div>
+
+                <!-- Column for smaller images -->
+                <div class="grid grid-rows-2 gap-6 h-72">
+                    <!-- Small Image 1 -->
+                    <div class="relative rounded-2xl overflow-hidden shadow-lg group border border-gray-200">
+                        <img src="https://asemari.com/pics/navgan/2.jpg" alt="نیسان بار اصفهان" class="w-full h-full object-cover transition duration-700 group-hover:scale-105">
+                        <div class="absolute inset-0 fleet-gradient"></div>
+                        <div class="absolute bottom-4 right-4 text-white">
+                            <h4 class="font-bold">نیسان و وانت‌بار</h4>
+                        </div>
+                    </div>
+                    <!-- Small Image 2 -->
+                    <div class="relative rounded-2xl overflow-hidden shadow-lg group border border-gray-200">
+                        <img src="https://asemari.com/pics/navgan/3.jpg" alt="تجهیزات داخلی کامیون باربری" class="w-full h-full object-cover transition duration-700 group-hover:scale-105">
+                        <div class="absolute inset-0 fleet-gradient"></div>
+                        <div class="absolute bottom-4 right-4 text-white">
+                            <h4 class="font-bold">تجهیزات ایمنی کامل</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CTA / Contact Section -->
+    <section id="contact" class="py-20 bg-asemari-blue">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">آماده جابه‌جایی هستید؟</h2>
+            <p class="text-gray-300 text-lg mb-10">
+                همین حالا تماس بگیرید و یک اسباب‌کشی شیرین و بدون دغدغه را در اصفهان تجربه کنید. مشاوره و بازدید ما کاملاً رایگان است.
+            </p>
+            
+            <div class="bg-white rounded-2xl p-8 shadow-2xl inline-block w-full max-w-2xl transform transition hover:scale-105 duration-300">
+                <div class="flex flex-col gap-6">
+                    <div class="text-center">
+                        <p class="text-gray-500 text-sm mb-1">مدیریت و هماهنگی (آقای شیرمردی)</p>
+                        <a href="tel:09137360687" class="block text-3xl md:text-4xl font-extrabold text-asemari-blue hover:text-asemari-orange transition mb-2">
+                            <span class="phone-num">۰۹۱۳-۷۳۶-۰۶۸۷</span>
+                        </a>
+                         <p class="text-gray-500 text-sm mb-1 mt-4">خط دوم (پشتیبانی)</p>
+                         <a href="tel:09392991643" class="block text-2xl font-bold text-gray-700 hover:text-asemari-orange transition">
+                            <span class="phone-num">۰۹۳۹-۲۹۹-۱۶۴۳</span>
+                        </a>
+                    </div>
+                    <a href="tel:09137360687" class="w-full bg-asemari-orange hover:bg-orange-600 text-white font-bold py-4 px-8 rounded-xl shadow-lg animate-bounce-slow mt-2">
+                        تماس فوری
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="col-span-1 md:col-span-2">
+                    <img src="https://asemari.com/pics/logo/logo_white_and_orange.png" alt="لوگو باربری آسماری" class="h-12 mb-4">
+                    <p class="text-sm leading-relaxed max-w-md">
+                        گروه جابه‌جایی آسماری، پیشرو در ارائه خدمات نوین اسباب‌کشی در اصفهان. هدف ما ارائه خدماتی در شأن خانواده‌های ایرانی با تکیه بر تخصص، تعهد و امانت‌داری است.
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 class="text-white font-bold text-lg mb-4 border-b-2 border-asemari-orange inline-block pb-1">دسترسی سریع</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="hover:text-asemari-orange transition">خانه</a></li>
+                        <li><a href="#services" class="hover:text-asemari-orange transition">خدمات ما</a></li>
+                        <li><a href="#gallery" class="hover:text-asemari-orange transition">نمونه کارها</a></li>
+                        <li><a href="#contact" class="hover:text-asemari-orange transition">تماس با ما</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-white font-bold text-lg mb-4 border-b-2 border-asemari-orange inline-block pb-1">اطلاعات تماس</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 ml-2 text-asemari-orange"></i>
+                            <span>اصفهان</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone ml-2 text-asemari-orange"></i>
+                            <span class="phone-num">۰۹۱۳-۷۳۶-۰۶۸۷</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-mobile-alt ml-2 text-asemari-orange"></i>
+                            <span class="phone-num">۰۹۳۹-۲۹۹-۱۶۴۳</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope ml-2 text-asemari-orange"></i>
+                            <span>info@asemari.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-sm text-gray-500">
+                <p>تمامی حقوق برای گروه جابه‌جایی آسماری محفوظ است © 1403</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu -->
+    <script>
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Close menu when clicking a link
+        const links = menu.querySelectorAll('a');
+        links.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+    </script>
+
+</body>
+</html>
